@@ -22,9 +22,6 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-    # TEST PHASE ONLY: keeps the Netlify test address out of Google.
-    # Delete this line on launch day, when thedriplabtx.com points to this site.
-    X-Robots-Tag = "noindex, nofollow"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
     Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://booking.mangomint.com https://*.jotform.com https://cdn.jotfor.ms https://*.googletagmanager.com https://*.googleadservices.com https://*.doubleclick.net https://*.google.com https://tagmanager.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.jotform.com https://cdn.jotfor.ms https://www.googletagmanager.com https://tagmanager.google.com; font-src 'self' https://fonts.gstatic.com https://cdn.jotfor.ms data:; img-src 'self' data: https:; frame-src https://booking.mangomint.com https://clients.mangomint.com https://*.jotform.com https://*.doubleclick.net https://www.googletagmanager.com; connect-src 'self' https://app.mangomint.com https://*.google-analytics.com https://*.googletagmanager.com https://*.analytics.google.com https://*.google.com https://*.googleadservices.com https://*.doubleclick.net https://*.jotform.com https://cdn.jotfor.ms https://*.jotfor.ms"
 
