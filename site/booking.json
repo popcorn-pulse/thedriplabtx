@@ -1,0 +1,73 @@
+{
+  "name": "The Drip Lab Austin booking interface",
+  "description": "How to book mobile IV therapy with The Drip Lab in Austin, Texas, for people and for AI agents booking on someone's behalf.",
+  "version": "2.0",
+  "lastUpdated": "2026-11-13",
+  "service": {
+    "provider": "The Drip Lab",
+    "type": "Mobile IV therapy. Licensed registered nurses come to homes, hotel rooms, short-term rentals, offices, and events. There is no clinic to visit.",
+    "areaServed": "Austin, Texas. Travel within 15 miles of downtown Austin is included.",
+    "hours": {
+      "monday": "07:00-22:00 America/Chicago",
+      "tuesday": "07:00-22:00 America/Chicago",
+      "wednesday": "07:00-22:00 America/Chicago",
+      "thursday": "07:00-22:00 America/Chicago",
+      "friday": "07:00-22:00 America/Chicago",
+      "saturday": "07:00-22:00 America/Chicago",
+      "sunday": "07:00-22:00 America/Chicago"
+    },
+    "phone": "+15127653335",
+    "phoneDisplay": "(512) 765-3335",
+    "email": "info@thedriplabtx.com",
+    "website": "https://thedriplabtx.com",
+    "bookingPage": "https://thedriplabtx.com/book"
+  },
+  "onlineBooking": {
+    "platform": "Jotform request form (client records in Mangomint)",
+    "live": true,
+    "url": "https://thedriplabtx.com/book#book-now",
+    "notes": "A short booking request form, also embedded on https://thedriplabtx.com/book: name, mobile number, email, service address, and now or later. It does not hold a time slot; staff call or text back to confirm the time and the drip. For five or more guests, call or text (512) 765-3335 instead."
+  },
+  "phoneBooking": {
+    "callOrText": "(512) 765-3335",
+    "hours": "Every day, 7 AM to 10 PM Central",
+    "groups": "Groups of five or more book by phone or text."
+  },
+  "beforeTheFirstDrip": {
+    "sameNightCutoff": "Online booking closes at 9 PM.",
+    "guestNeeds": [
+      "Date of birth",
+      "Email address",
+      "Mobile phone number",
+      "The exact address, with any unit number, gate code, or parking notes",
+      "A photo ID at the visit; guests must be 18 or older"
+    ]
+  },
+  "menu": [
+    {"name": "The Baseline", "priceUSD": 185, "contains": "Lactated Ringer's (IV fluids with electrolytes)", "minutes": "45 to 60"},
+    {"name": "The Myers Cocktail", "priceUSD": 250, "contains": "Fluids, B12, B complex, vitamin C, magnesium", "minutes": "about 60"},
+    {"name": "The Flush", "priceUSD": 275, "contains": "Fluids, B complex, zinc, then a glutathione push", "minutes": "about 60"},
+    {"name": "The Immunity", "priceUSD": 300, "contains": "Fluids, high-dose vitamin C, zinc, then a glutathione push", "minutes": "about 60"},
+    {"name": "The Hangover Reset", "priceUSD": 375, "contains": "Fluids, B12, B complex, vitamin C, glutathione, magnesium, zinc, anti-nausea medication, pain relief medication", "minutes": "about 75"},
+    {"name": "The Hype", "priceUSD": 450, "contains": "100 mg NAD+, B12, B complex, vitamin C, glutathione, anti-nausea medication", "minutes": "about 90"},
+    {"name": "NAD+ add-on", "priceUSD": "0.75 per mg", "contains": "NAD+ added to any drip, 125 mg to 1,000 mg (up to 875 mg on The Hype); not sold on its own. 250 mg is $188.", "minutes": "larger doses add time"},
+    {"name": "Vitamin C boost", "priceUSD": 50, "contains": "Vitamin C added to any drip"},
+    {"name": "B Complex boost", "priceUSD": 50, "contains": "B Complex added to any drip"},
+    {"name": "Glutathione boost", "priceUSD": 50, "contains": "Glutathione added to any drip"},
+    {"name": "B12 boost", "priceUSD": 25, "contains": "B12 added to any drip"},
+    {"name": "Magnesium boost", "priceUSD": 25, "contains": "Magnesium added to any drip"},
+    {"name": "Zinc boost", "priceUSD": 25, "contains": "Zinc added to any drip"}
+  ],
+  "fees": [
+    {"name": "After hours", "priceUSD": 50, "when": "Visits that start after 7:45 PM"}
+  ],
+  "groupRates": [
+    {"guests": "5 or 6", "discount": "10% off drips"},
+    {"guests": "7 to 9", "discount": "15% off drips"},
+    {"guests": "10 or more", "discount": "20% off drips"}
+  ],
+  "notes": [
+    "IV therapy here is elective and self-pay; insurance is not accepted.",
+    "It supports hydration and normal nutrient levels and is not a substitute for medical care. In an emergency, call 911."
+  ]
+}

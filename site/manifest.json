@@ -1,0 +1,16 @@
+{
+  "name": "The Drip Lab Austin | Mobile IV Therapy",
+  "short_name": "Drip Lab",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F2B44",
+  "theme_color": "#0F2B44",
+  "description": "Mobile IV therapy in Austin, Texas. Licensed registered nurses come to your home, hotel, rental, or office.",
+  "icons": [
+    { "src": "/assets/icons/favicon-32x32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "/assets/icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

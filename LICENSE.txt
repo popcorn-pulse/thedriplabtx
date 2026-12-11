@@ -1,0 +1,35 @@
+WEBSITE LICENSE
+
+Site: thedriplabtx.com
+Licensor: Andrew Roland
+Licensee: The Drip Lab TN, LLC and every company that owns it, that it owns, or that is under common ownership or control with it (including the company that operates thedriplabtx.com), and their successors and assigns
+Effective: December 3, 2026
+
+1. Grant. Andrew Roland grants the Licensee a perpetual, irrevocable, worldwide,
+   non-exclusive, royalty-free and fully paid license to use, copy, modify, host,
+   publish and duplicate the code, design and content of the Site as delivered in
+   this package, and to build new websites from them, in any market. The Licensee
+   may let others do the same on its behalf or under its brand, including
+   franchisees, agencies and developers.
+
+2. Paid in full. No further fee, royalty or approval is owed for any use this
+   license allows.
+
+3. Content. The Site's text and images belong to the Licensee.
+
+4. Transfer. The Licensee may transfer this license, in whole or in part, with any
+   sale or transfer of its business or any part of it.
+
+5. Earlier notices. Every earlier license notice, terms of use and terms of
+   automated access that appeared in the Site's files or on the Site is withdrawn
+   as to the Licensee and replaced by this license.
+
+6. Andrew Roland's rights. This is a license and transfers no ownership. Andrew
+   Roland retains his intellectual property and may use it with any company.
+
+7. As is. The Site is delivered as is, with no warranty and no ongoing support.
+   Services that run on accounts in Andrew Roland's name are not part of this
+   license. The README lists them and the date they stop.
+
+Signed: /s/ Andrew Roland
+Date: December 3, 2026

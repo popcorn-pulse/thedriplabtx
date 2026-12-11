@@ -1,0 +1,9 @@
+# ── Printed-menu QR (PERMANENT) ──
+# Kept for any printed menu whose QR encodes thedriplabtx.com/p/menu (the current
+# Austin edition has no QR). A scan lands on /book with the UTM tags.
+/p/menu          /book?utm_source=menu-brochure&utm_medium=qr&utm_campaign=print   302
+
+# ── Ad display path (PERMANENT) ──
+# The Austin search ad prints thedriplabtx.com/book-now under its headline (display
+# path only; clicks go to /lp-mobile-iv). Anyone who types that address lands on the ad page.
+/book-now        /lp-mobile-iv   301
