@@ -37,4 +37,5 @@ html.holiday .lp-promo-tag{background:#b3262e;color:#fff}
 
 
 
-@media(max-width:1024px){html.holiday .lp-hero-in{padding-top:46px}}
+html.holiday .lp-hero-in{padding-top:78px}
+@media(max-width:1024px){html.holiday .lp-hero-in{padding-top:50px}}
