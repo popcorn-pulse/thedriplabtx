@@ -22,7 +22,7 @@ var on=q?q==='1':(today>=CFG.start||today<=CFG.end);
 if(!on)return;
 document.documentElement.classList.add('holiday');
 function lights(){
-  var cols=['#ffd970','#ffffff','#6fd39a','#ffd970','#8fc1e8','#ffffff'],W=1440,n=22,s='<svg viewBox="0 0 '+W+' 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q'+W/4+' 34 '+W/2+' 8 T'+W+' 4" fill="none" stroke="#1d3347" stroke-width="2"/>';
+  var cols=['#e0413b','#f6d58a','#4f9a74','#f6d58a','#e0413b','#8fc1e8'],W=1440,n=22,s='<svg viewBox="0 0 '+W+' 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q'+W/4+' 34 '+W/2+' 8 T'+W+' 4" fill="none" stroke="#1d3347" stroke-width="2"/>';
   for(var i=0;i<n;i++){var x=(i+.5)*W/n,t=x/W,y=4+24*Math.sin(Math.PI*((t*2)%1)),c=cols[i%cols.length];
     s+='<circle class="g" cx="'+x+'" cy="'+(y+9)+'" r="10" fill="'+c+'" opacity=".3"/><rect x="'+(x-2.5)+'" y="'+(y-1)+'" width="5" height="4" fill="#3b4b5a"/><ellipse cx="'+x+'" cy="'+(y+8)+'" rx="4" ry="6" fill="'+c+'"/>';}
   return s+'</svg>';
@@ -33,7 +33,7 @@ function go(){
     var bar=document.createElement('div');bar.className='hol-bar';
     bar.innerHTML=lp&&CFG.lpBar?'<span>'+CFG.lpBar+'</span><a href="#book-now" data-book="holiday-bar">'+CFG.lpLink+'</a>':'<span>'+CFG.bar+'</span><a href="'+CFG.book+'">'+CFG.barLink+'</a>';
     hdr.insertBefore(bar,hdr.firstChild);
-    var lt=document.createElement('div');lt.className='hol-lights';lt.innerHTML=lights();bar.appendChild(lt);var fit=function(){document.documentElement.style.setProperty('--hol-h',bar.offsetHeight+'px')};fit();window.addEventListener('resize',fit);
+    var fitb=null;var sp=document.querySelector('.nav-spacer, .lp-spacer'),mn=document.querySelector('main'),host=mn&&mn.firstElementChild;while(host&&(host.classList.contains('skip-link')||host.tagName==='SCRIPT'))host=host.nextElementSibling;if(host&&!host.querySelector('.hol-lights')){var lt=document.createElement('div');lt.className='hol-lights';lt.setAttribute('aria-hidden','true');lt.innerHTML=lights();host.classList.add('hol-host');host.insertBefore(lt,host.firstChild);var place=function(){var hidden=!sp||sp.offsetHeight===0;lt.style.top=hidden?Math.round(hdr.getBoundingClientRect().bottom+window.scrollY-host.getBoundingClientRect().top-window.scrollY)+'px':'0px'};place();window.addEventListener('resize',place);}var fit=function(){document.documentElement.style.setProperty('--hol-h',bar.offsetHeight+'px')};fit();window.addEventListener('resize',fit);
   }
   var hero=document.querySelector('.hero .hero-content');
   if(hero&&/(^|\/)(index\.html)?$/.test(location.pathname)){
