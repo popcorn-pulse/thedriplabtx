@@ -8,7 +8,7 @@ html.holiday .hol-lights{transition:opacity .3s ease}html.holiday.hol-scrolled .
 html.holiday .hol-lights svg{display:block;width:100%;height:44px}
 html.holiday .nav-spacer{margin-top:36px}
 html.holiday .mobile-menu{padding-top:116px}
-html.holiday .hero-grain{background-image:url(../images/holiday-snow.svg);background-size:160px 160px;opacity:1;mix-blend-mode:normal}
+html.holiday .hero-grain{background-image:url(../images/holiday-snow.svg?v=2);background-size:160px 160px;opacity:1;mix-blend-mode:normal}
 html.holiday .hol-card{position:relative;z-index:2;background:var(--ivory,#faf9f7);color:var(--navy,#0f2b44);border-top:8px solid #b3262e;border-radius:12px;padding:12px 16px;margin:0 0 20px;max-width:600px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;text-shadow:none}
 html.holiday .hero h1{font-size:clamp(48px,5.6vw,92px);margin-bottom:18px}
 html.holiday .hero-sub{margin-bottom:22px}
@@ -27,7 +27,7 @@ html.holiday .hol-btns{display:flex;gap:8px;flex-wrap:wrap}
 /* Ad landing page (lp-*) */
 html.holiday .lp-spacer{margin-top:36px}
 html.holiday .lp-hero{position:relative}
-html.holiday .lp-hero::after{content:"";position:absolute;inset:0;background:url(../images/holiday-snow.svg) 0 0/160px 160px;pointer-events:none;z-index:1}
+html.holiday .lp-hero::after{content:"";position:absolute;inset:0;background:url(../images/holiday-snow.svg?v=2) 0 0/160px 160px;pointer-events:none;z-index:1}
 html.holiday .lp-hero-in{position:relative;z-index:2}
 html.holiday .lp-promo{border-top:8px solid #b3262e}
 html.holiday .lp-promo-tag{background:#b3262e;color:#fff}
