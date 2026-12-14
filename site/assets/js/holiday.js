@@ -10,7 +10,7 @@ var CFG={
   "book": "/book?utm_source=site&utm_medium=holiday&utm_campaign=nye-reset",
   "cardTag": "Pre-book by Dec 31",
   "cardTitle": "New Year's Day Reset: 15% off",
-  "cardText": "Hangover Reset at your door on Jan 1: <s>$375</s> <b>$319</b>.",
+  "cardText": "Hangover Reset at your door on Jan 1: <b>15% off</b> when you pre-book by Dec 31.",
   "cardBtn": "Pre-book Jan 1",
   "lpBar": "Happy holidays from The Drip Lab<span class=\"hol-x\">: 20% off every IV through December 31</span>.",
   "lpLink": "Book now"
